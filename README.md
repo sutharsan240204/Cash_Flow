@@ -1,1 +1,2 @@
+# Cash_Flow
 CashFlow is an offline Expense Tracker App designed to simplify personal finance management. Built using Java and XML in Android Studio, the app allows users to log income and expenses, categorize them under different account types, and view graphical summaries through pie charts.The documentation in this branch provides a detailed explanation of the app’s design, features, source code, and implementation details.
